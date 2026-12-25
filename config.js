@@ -3,6 +3,6 @@
 window.DOCCLINI_CONFIG = {
    supabaseUrl: "https://ysvpwbqdsjluslululvp.supabase.co",
   supabaseKey: "sb_publishable_qpoj4hqopqUyo3SmcOdnWg_WNaiCl7R",
-  supportEmail: "",   // shown on the login page, for example "support@yourdomain.in"
+  supportEmail: "Corporatedoctor.team@gmail.com",   // shown on the login page, for example "support@yourdomain.in"
   homeUrl: "https://corporatedoctor.in"
 };
